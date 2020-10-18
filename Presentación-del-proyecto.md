@@ -1,7 +1,5 @@
 # **Presentación del proyecto**
-**Explicación resumida** 
-
-PRESENTACIÓN: ANÁLISIS DE LA SOLUCIÓN
+## Análisis de la solución
 La solución que voy a implementar es Instadroid, una red social para compartir fotografías y momentos de una persona para cualquier dispositivo móvil del mercado, por lo que se deberá utilizar cualquier herramienta que nos permita desarrollar una aplicación multiplataforma (Android o IOS).
 La aplicación consiste principalmente en una línea de tiempo en la que podremos ver las fotografías que siguen los otros usuarios a los que seguimos. En esta fotografía podremos realizar acciones como dar un me gusta o añadir un comentario. De igual manera, podremos ver las interacciones que los demás usuarios de la aplicación hacen sobre la fotografía. Estas interacciones se actualizarán en tiempo real.
 De igual manera, podremos subir nuestras fotos (ya sea echándolas con la cámara o eligiéndolas de nuestra galería). Además, podremos añadir una serie de retoques en forma de filtros a la hora de subir nuestra foto. 
@@ -15,7 +13,6 @@ Para poder llevar a cabo todo esto de forma correcta necesitamos un backend que 
 Las peticiones hacia el servidor (ya sea una API REST o Firebase) deben ser todas seguras con mecanismos como JWT o el propio sistema de autenticación de Firebase. 
 Finalmente, ambas aplicaciones van a estar desplegadas (en el caso de la aplicación servidor si fuera necesario con Docker, AWS o Heroku y en el caso de cliente se encontrarán publicadas en las App Store), para poder ser accesibles desde cualquier momento y lugar.
 ## Estudio de mercado y valor del producto
-INSTADROID: ESTUDIO DE MERCADO
 Un estudio de mercado consiste en una iniciativa empresarial con el fin de hacerse una idea sobre la viabilidad comercial de una actividad económica  . Este estudio tiene un objetivo económico, es decir, su objetivo es generar beneficio económico con la actividad económica cuya validez queremos probar en el mercado.
 Esta investigación busca anticipar la respuesta de los clientes potenciales y la competencia ante un producto o servicio concreto, por lo que no solo se hacen estudios de mercado cuando queremos emprender una aventura empresarial, si no siempre que queramos probar nuestros productos o servicios, saber cómo podemos mejorarlos, de qué manera posicionarlos en el mercado, etc. 
 De esta manera, con un estudio de mercado bien realizado, conoceremos el perfil y el comportamiento de nuestros clientes, la situación del mercado o industria a la que nos dedicamos, cómo trabaja nuestra competencia, etc. Incluso podemos llegar a descubrir nuevas necesidades que no conocíamos de nuestro público objetivo. 
