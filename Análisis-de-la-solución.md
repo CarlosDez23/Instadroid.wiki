@@ -82,4 +82,4 @@ RI5  Comentario: Representa un comentario que hace un usuario en una publicac
 Un caso de uso es la descripción de una acción o actividad. Un diagrama de casos de uso es una descripción de las actividades que deberá realizar alguien o algo con nuestro sistema para llevar a cabo algún proceso. 
 En nuestro contexto de desarrollo de una aplicación un diagrama de casos de uso representa a un sistema o subsistema como un conjunto de interacciones que se desarrollarán entre casos de uso y entre estos y sus actores en respuesta a un evento que inicia un actor principal. Los diagramas de casos de uso sirven para especificar la comunicación y el comportamiento de un sistema mediante su interacción con los usuarios u otros 
 En el caso de Instadroid, este sería el diagrama de casos de uso para el sistema: 
-[[/documentacion/graficos/diagramacasosdeuso.png|Diagramad de casos de uso]] 
+[[https://raw.githubusercontent.com/CarlosDez23/Instadroid/master/documentacion/graficos/diagramacasosdeuso.png|Diagrama de casos de uso]] 
