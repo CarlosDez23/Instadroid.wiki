@@ -1,5 +1,5 @@
 # **Presentación del proyecto**
-##**Explicación resumida** 
+**Explicación resumida** 
 
 **PRESENTACIÓN: ANÁLISIS DE LA SOLUCIÓN**
 La solución que voy a implementar es Instadroid, una red social para compartir fotografías y momentos de una persona para cualquier dispositivo móvil del mercado, por lo que se deberá utilizar cualquier herramienta que nos permita desarrollar una aplicación multiplataforma (Android o IOS).
