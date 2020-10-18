@@ -1,7 +1,7 @@
 # **Presentación del proyecto**
 **Explicación resumida** 
 
-**PRESENTACIÓN: ANÁLISIS DE LA SOLUCIÓN**
+PRESENTACIÓN: ANÁLISIS DE LA SOLUCIÓN
 La solución que voy a implementar es Instadroid, una red social para compartir fotografías y momentos de una persona para cualquier dispositivo móvil del mercado, por lo que se deberá utilizar cualquier herramienta que nos permita desarrollar una aplicación multiplataforma (Android o IOS).
 La aplicación consiste principalmente en una línea de tiempo en la que podremos ver las fotografías que siguen los otros usuarios a los que seguimos. En esta fotografía podremos realizar acciones como dar un me gusta o añadir un comentario. De igual manera, podremos ver las interacciones que los demás usuarios de la aplicación hacen sobre la fotografía. Estas interacciones se actualizarán en tiempo real.
 De igual manera, podremos subir nuestras fotos (ya sea echándolas con la cámara o eligiéndolas de nuestra galería). Además, podremos añadir una serie de retoques en forma de filtros a la hora de subir nuestra foto. 
