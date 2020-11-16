@@ -52,6 +52,7 @@ Como fuentes de la aplicación se han utilizado dos:
 
 ### **Prototipado de Instadroid**
 Se remite a la visualización del vídeo de demostración del prototipo en Youtube a través del siguiente enlace: https://www.youtube.com/watch?v=_RwGjg4G_dE 
+Igualmente el archivo que contiene el proyecto de Just in Mind se encuentra en este repositorio, para descargarlo y ejectuarlo: https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/prototipo/protipoui.vp
 Se adjuntan algunas capturas del prototipo:
 - Pantalla de Login
 
