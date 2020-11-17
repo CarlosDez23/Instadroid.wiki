@@ -82,3 +82,40 @@ Se adjuntan algunas capturas del prototipo:
 
 ![PantallaSubirFoto](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/subirfoto.JPG)
 
+### **Pequeña guía de navegación**
+
+**Caso de uso login y extensiones**
+
+![culogin](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/culoginregistro.JPG)
+
+**Caso de uso timeline y extensiones**
+
+![cutimeline](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/cutimeline.JPG)
+
+**Caso de uso subir foto**
+
+![cusubirfoto](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/cusubirfoto.JPG)
+
+**Caso de uso perfil y extensiones**
+
+![cuperfil1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/cuperfil1.JPG)
+
+![cuperfil2](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/cuperfil2.JPG)
+
+![cuperfil3](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/cuperfil4.JPG)
+
+**Caso de uso búsqueda y extensiones**
+
+![cubusqueda1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/cubusqueda.JPG)
+
+![cubusqueda2](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/cubusqueda2.JPG)
+
+**Caso de uso chat**
+
+![cuchat](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/cuchat.JPG)
+
+**Caso de uso notificaciones**
+
+![cunotificaciones1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/cunotificaciones.JPG)
+
+![cunotificaciones2](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/cunotificaciones2.JPG)
