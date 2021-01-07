@@ -1,0 +1,6 @@
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/bibliografia/bibliograf%C3%ADa_page-0001.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/bibliografia/bibliograf%C3%ADa_page-0002.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/bibliografia/bibliograf%C3%ADa_page-0003.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/bibliografia/bibliograf%C3%ADa_page-0004.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/bibliografia/bibliograf%C3%ADa_page-0005.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/bibliografia/bibliograf%C3%ADa_page-0006.jpg)
