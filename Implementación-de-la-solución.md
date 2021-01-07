@@ -132,5 +132,37 @@ De igual manera, estos son los servicios a utilizar en Firebase:
 -	Cloud Messaging: Para enviar las notificaciones.
 
 
+## **Aspectos más relevantes de la implementación**
+
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0001.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0002.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0003.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0004.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0005.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0006.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0007.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0008.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0009.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0010.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0011.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0012.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0013.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0014.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0015.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0016.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0017.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0018.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0019.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0020.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0021.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0022.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0023.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0024.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0025.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0026.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0027.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0028.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0029.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/implementacion/implementacionsolucionaspectosrelevantes_page-0030.jpg)
 
 
