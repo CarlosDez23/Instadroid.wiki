@@ -1,0 +1,2 @@
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/conclusiones/conclusionesyvaloracion_page-0001.jpg)
+![1](https://github.com/CarlosDez23/Instadroid/blob/master/documentacion/graficos/conclusiones/conclusionesyvaloracion_page-0002.jpg)
